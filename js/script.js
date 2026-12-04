@@ -18,11 +18,13 @@ function alterarModo(modo) {
     botaoSelecionado = botaoProducao;
   }
 
-  mensagem.textContent += " " + texto;
+  mensagem.textContent += "  " + texto;
   botaoSelecionado.classList.add("ativo");
 
   // A COMPLETAR: atualizar a imagem e seu texto alternativo conforme o modo.
   // Arquivos disponíveis: img/desenvolvimento.svg e img/producao.svg.
+  imagem.setAttribute("src", "img/desenvolvimento.svg");
+  imagem.setAttribute("src", "img/producao.svg");
 }
 
 botaoDesenvolvimento.addEventListener("click", function () {
